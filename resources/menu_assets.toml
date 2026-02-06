@@ -1,0 +1,49 @@
+[main-menu]
+base_path = ""
+images = "mm-asset-.*"
+
+[mm-asset-bg]
+path = "mine/main.png"
+
+[main-menu-platforms]
+image_size = {1200|800}
+polys = ["mm-platform-1", "mm-platform-2", "mm-platform-3", "mm-platform-4"]
+    [mm-platform-1]
+    section = "top-left"
+    verts = [{10|400}, {184|400}, {189|405}, {189|419}, {184|424}, {10|424}, {5|419}, {5|405}]
+
+    [mm-platform-2]
+    section = "bottom-left"
+    verts = [{265|610}, {438|610}, {444|615}, {444|629}, {439|633}, {264|633}, {260|629}, {260|615}]
+
+    [mm-platform-3]
+    section = "bottom-right"
+    verts = [{728|610}, {899|610}, {904|615}, {904|629}, {899|634}, {725|634}, {720|629}, {720|615}]
+
+    [mm-platform-4]
+    section = "top-right"
+    verts = [{1015|400}, {1188|400}, {1194|405}, {1194|419}, {1189|424}, {1015|424}, {1010|419}, {1010|405}]
+
+[main-menu-play]
+image_size = {1200|800}
+polys = ["main-menu-play-sensor"]
+    [main-menu-play-sensor]
+    verts = [{370|798}, {800|798}, {800|800}, {370|800}]
+
+[main-menu-exit]
+image_size = {1200|800}
+polys = ["main-menu-exit-sensor"]
+    [main-menu-exit-sensor]
+    verts = [{0|798}, {320|798}, {320|800}, {0|800}]
+
+[main-menu-highscore]
+image_size = {1200|800}
+polys = ["main-menu-highscore-sensor"]
+    [main-menu-highscore-sensor]
+    verts = [{1020|230}, {1178|229}, {1187|394}, {1030|395}]
+
+[main-menu-demo]
+image_size = {1200|800}
+polys = ["main-menu-demo-sensor"]
+    [main-menu-demo-sensor]
+    verts = [{894|799}, {1195|797}, {1062|874}]

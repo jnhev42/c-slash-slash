@@ -1,0 +1,5 @@
+cmake-build-debug/
+sdl2/
+build/
+.idea/
+.vscode/

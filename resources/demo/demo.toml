@@ -1,0 +1,9 @@
+[demo-sprites]
+base_path = "demo/"
+images = ["c", "star"]
+
+[c]
+path = "the-c.png"
+
+[star]
+path = "star.png"

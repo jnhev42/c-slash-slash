@@ -1,0 +1,109 @@
+[player_sword_defence0]
+base_path = "dungeon/Sprites/Player/Sword/Defence0/"
+variants = ["attack", "walk", "idle", "death"]
+image_size = {160|160}
+polys = ["poly_0"]
+    [poly_0]
+    section = "whole"
+    verts = [{73|93}, {90|93}, {94|108}, {94|140}, {88|160}, {74|160}, {68|140}, {68|108}]
+
+[attack]
+frames = ["attack_f0", "attack_f1", "attack_f2", "attack_f3"]
+    [attack_f0]
+    file = "Player_Attack_Sword_Defence0_0.png"
+    duration = 0.2
+
+    [attack_f1]
+    file = "Player_Attack_Sword_Defence0_1.png"
+    duration = 0.2
+
+    [attack_f2]
+    file = "Player_Attack_Sword_Defence0_2.png"
+    duration = 0.2
+
+    [attack_f3]
+    file = "Player_Attack_Sword_Defence0_3.png"
+    duration = 0.2
+
+[walk]
+frames = ["walk_f0", "walk_f1", "walk_f2", "walk_f3"]
+    [walk_f0]
+    file = "Player_Walk_Sword_Defence0_0.png"
+    duration = 0.2
+
+    [walk_f1]
+    file = "Player_Walk_Sword_Defence0_1.png"
+    duration = 0.2
+
+    [walk_f2]
+    file = "Player_Walk_Sword_Defence0_2.png"
+    duration = 0.2
+
+    [walk_f3]
+    file = "Player_Walk_Sword_Defence0_3.png"
+    duration = 0.2
+
+[idle]
+frames = ["idle_f0", "idle_f1", "idle_f2", "idle_f3"]
+    [idle_f0]
+    file = "Player_Idle_Sword_Defence0_0.png"
+    duration = 0.2
+
+    [idle_f1]
+    file = "Player_Idle_Sword_Defence0_1.png"
+    duration = 0.2
+
+    [idle_f2]
+    file = "Player_Idle_Sword_Defence0_2.png"
+    duration = 0.2
+
+    [idle_f3]
+    file = "Player_Idle_Sword_Defence0_3.png"
+    duration = 0.2
+
+[death]
+frames = ["death_f0", "death_f1", "death_f2", "death_f3"]
+    [death_f0]
+    file = "../Player_Death_Sword_0.png"
+    duration = 0.4
+
+    [death_f1]
+    file = "../Player_Death_Sword_1.png"
+    duration = 0.3
+
+    [death_f2]
+    file = "../Player_Death_Sword_2.png"
+    duration = 0.3
+
+    [death_f3]
+    file = "../Player_Death_Sword_3.png"
+    duration = 0.3
+
+
+[sword]
+image_size = {160|160}
+polys = ["sword_p0"]
+[sword_p0]
+section = "sword"
+verts = [{132|80}, {180|120}, {118|180}]
+
+
+[steel-chair]
+base_path = ""
+variants = ["steel"]
+image_size = {80|93}
+polys = ["steel_p0", "steel_p1"]
+    [steel_p0]
+    section = "main"
+    verts = [{28|3}, {34|3}, {71|71}, {71|74}, {43|88}, {38|88}, {6|26}, {6|17}]
+    [steel_p1]
+    section = "bottom-left"
+    verts = [{15|22}, {38|56}, {8|74}]
+
+    [steel]
+    frames = ["steel_f0"]
+        [steel_f0]
+        file = "STEEL_CHAIR.png"
+        duration = 99.9
+
+

@@ -1,0 +1,33 @@
+[pause-menu]
+base_path = "mine/"
+images = "pause-f.*"
+
+[pause-f0]
+path = "falling_star1.png"
+
+[pause-f1]
+path = "falling_star2.png"
+
+[pause-f2]
+path = "falling_star3.png"
+
+[pause-f3]
+path = "falling_star4.png"
+
+[pause-f4]
+path = "falling_star5.png"
+
+[pause-f5]
+path = "falling_star6.png"
+
+[pause-f6]
+path = "falling_star7.png"
+
+[pause-f7]
+path = "falling_star8.png"
+
+[pause-f8]
+path = "falling_star9.png"
+
+[pause-f9]
+path = "falling_star10.png"

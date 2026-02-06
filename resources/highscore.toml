@@ -1,0 +1,6 @@
+[highscore]
+base_path = ""
+images = ["background"]
+
+[background]
+path = "highscores.png"

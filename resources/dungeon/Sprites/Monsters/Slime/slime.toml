@@ -1,0 +1,38 @@
+[slime-anim]
+base_path = "dungeon/Sprites/Monsters/Slime/Variant0/"
+variants = ["alive", "death"]
+image_size = {160|160}
+polys = ["poly-0"]
+    [poly-0]
+    section = "whole"
+    verts = [{48|136}, {83|130}, {123|123}, {123|151}, {40|151}]
+
+[alive]
+frames = ["alive-f0", "alive-f1", "alive-f2", "alive-f3"]
+    [alive-f0]
+    file = "Slime_Walk_0.png"
+    duration = 0.2
+    [alive-f1]
+    file = "Slime_Walk_1.png"
+    duration = 0.2
+    [alive-f2]
+    file = "Slime_Walk_2.png"
+    duration = 0.2
+    [alive-f3]
+    file = "Slime_Walk_3.png"
+    duration = 0.2
+
+[death]
+frames = ["death-f0", "death-f1", "death-f2", "death-f3"]
+    [death-f0]
+    file = "Slime_Death_0.png"
+    duration = 0.2
+    [death-f1]
+    file = "Slime_Death_1.png"
+    duration = 0.2
+    [death-f2]
+    file = "Slime_Death_2.png"
+    duration = 0.2
+    [death-f3]
+    file = "Slime_Death_3.png"
+    duration = 0.2

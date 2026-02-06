@@ -1,0 +1,21 @@
+[health]
+base_path = "dungeon/HUD/HP/"
+images = "hp-.*"
+
+[hp-0]
+path = "HP_Value_0.png"
+
+[hp-1]
+path = "HP_Value_1.png"
+
+[hp-2]
+path = "HP_Value_2.png"
+
+[hp-3]
+path = "HP_Value_3.png"
+
+[hp-4]
+path = "HP_Value_4.png"
+
+[hp-5]
+path = "HP_Value_5.png"

@@ -1,0 +1,57 @@
+[background]
+base_path = "bg/"
+images = ".*"
+
+[wall-north-full]
+path = "tile009.png"
+
+[wall-north-right]
+path = "tile024.png"
+
+[wall-north-left]
+path = "tile025.png"
+
+[wall-east-upper]
+path = "tile000.png"
+
+[wall-east-center]
+path = "tile004.png"
+
+[wall-east-lower]
+path = "tile008.png"
+
+[wall-south-center]
+path = "tile001.png"
+
+[wall-south-left]
+path = "tile020.png"
+
+[wall-south-right]
+path = "tile021.png"
+
+[wall-south-full]
+path = "tile032.png"
+
+[wall-west-upper]
+path = "tile002.png"
+
+[wall-west-center]
+path = "tile006.png"
+
+[wall-west-lower]
+path = "tile010.png"
+
+[blank]
+path = "tile005.png"
+
+[empty]
+path = "tile007.png"
+
+[door]
+path = "tile033.png"
+
+[keys]
+path = "keys.png"
+
+[next-level]
+path = "tile036.png"
